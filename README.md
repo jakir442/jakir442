@@ -129,34 +129,36 @@ I'm an Informatics Engineering student at **Institut Teknologi Garut, Indonesia*
   <img src="assets/divider.svg" width="100%" alt="" />
 </div>
 
+
 ## 📊 GitHub Activity
 
 <div align="center">
 
 <a href="https://github.com/jakir442">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jakir442&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics for jakir442" />
+  <img height="170" src="https://gitshine.com/api?username=jakir442&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub Statistics" />
 </a>
 <a href="https://github.com/jakir442">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jakir442&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Most used languages for jakir442" />
+  <img height="170" src="https://gitshine.com/api/top-langs/?username=jakir442&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Most Used Languages" />
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/jakir442">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jakir442&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+  <img width="100%" src="https://gitshine.com/graph?username=jakir442&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://streak-stats.demolab.com?user=jakir442&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="100%" src="https://streak-stats.demolab.com?user=jakir442&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 <br/><br/>
 
-<sub>Statistics are provided by third-party services and may occasionally be unavailable or delayed.</sub>
+<sub>GitHub activity statistics may be delayed or temporarily unavailable.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
 </div>
+
 
 ## 🌱 Beyond the Code
 
