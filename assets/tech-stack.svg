@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 362" width="1200" height="362" role="img" aria-label="Technology toolkit">
+<text x="600" y="40" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#A78BFA" letter-spacing="1.5">Frontend</text>
+<g transform="translate(108 62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.7s" begin="0.4s" repeatCount="indefinite"/>
+<rect width="99" height="44" rx="22" fill="#14122B" stroke="#E34F26" stroke-opacity=".45"/>
+<rect width="99" height="44" rx="22" fill="#E34F26" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#E34F26"/><circle cx="24" cy="22" r="6" fill="none" stroke="#E34F26" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">HTML</text></g></g>
+<g transform="translate(220 62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.4s" begin="0.8s" repeatCount="indefinite"/>
+<rect width="90" height="44" rx="22" fill="#14122B" stroke="#1572B6" stroke-opacity=".45"/>
+<rect width="90" height="44" rx="22" fill="#1572B6" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#1572B6"/><circle cx="24" cy="22" r="6" fill="none" stroke="#1572B6" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">CSS</text></g></g>
+<g transform="translate(322 62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.1s" begin="1.2s" repeatCount="indefinite"/>
+<rect width="156" height="44" rx="22" fill="#14122B" stroke="#F7DF1E" stroke-opacity=".45"/>
+<rect width="156" height="44" rx="22" fill="#F7DF1E" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#F7DF1E"/><circle cx="24" cy="22" r="6" fill="none" stroke="#F7DF1E" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">JavaScript</text></g></g>
+<g transform="translate(490 62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.0s" begin="1.6s" repeatCount="indefinite"/>
+<rect width="156" height="44" rx="22" fill="#14122B" stroke="#3178C6" stroke-opacity=".45"/>
+<rect width="156" height="44" rx="22" fill="#3178C6" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#3178C6"/><circle cx="24" cy="22" r="6" fill="none" stroke="#3178C6" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">TypeScript</text></g></g>
+<g transform="translate(658 62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.7s" begin="0.0s" repeatCount="indefinite"/>
+<rect width="109" height="44" rx="22" fill="#14122B" stroke="#61DAFB" stroke-opacity=".45"/>
+<rect width="109" height="44" rx="22" fill="#61DAFB" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#61DAFB"/><circle cx="24" cy="22" r="6" fill="none" stroke="#61DAFB" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">React</text></g></g>
+<g transform="translate(778 62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.4s" begin="0.4s" repeatCount="indefinite"/>
+<rect width="127" height="44" rx="22" fill="#14122B" stroke="#FFFFFF" stroke-opacity=".45"/>
+<rect width="127" height="44" rx="22" fill="#FFFFFF" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#FFFFFF"/><circle cx="24" cy="22" r="6" fill="none" stroke="#FFFFFF" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">Next.js</text></g></g>
+<g transform="translate(918 62)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.1s" begin="0.8s" repeatCount="indefinite"/>
+<rect width="174" height="44" rx="22" fill="#14122B" stroke="#38BDF8" stroke-opacity=".45"/>
+<rect width="174" height="44" rx="22" fill="#38BDF8" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#38BDF8"/><circle cx="24" cy="22" r="6" fill="none" stroke="#38BDF8" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">Tailwind CSS</text></g></g>
+<text x="600" y="144" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#A78BFA" letter-spacing="1.5">Backend &amp; Data</text>
+<g transform="translate(253 166)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.0s" begin="1.2s" repeatCount="indefinite"/>
+<rect width="127" height="44" rx="22" fill="#14122B" stroke="#5FA04E" stroke-opacity=".45"/>
+<rect width="127" height="44" rx="22" fill="#5FA04E" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#5FA04E"/><circle cx="24" cy="22" r="6" fill="none" stroke="#5FA04E" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">Node.js</text></g></g>
+<g transform="translate(392 166)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.7s" begin="1.6s" repeatCount="indefinite"/>
+<rect width="127" height="44" rx="22" fill="#14122B" stroke="#CBD5E1" stroke-opacity=".45"/>
+<rect width="127" height="44" rx="22" fill="#CBD5E1" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#CBD5E1"/><circle cx="24" cy="22" r="6" fill="none" stroke="#CBD5E1" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">Express</text></g></g>
+<g transform="translate(531 166)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.4s" begin="0.0s" repeatCount="indefinite"/>
+<rect width="127" height="44" rx="22" fill="#14122B" stroke="#47A248" stroke-opacity=".45"/>
+<rect width="127" height="44" rx="22" fill="#47A248" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#47A248"/><circle cx="24" cy="22" r="6" fill="none" stroke="#47A248" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">MongoDB</text></g></g>
+<g transform="translate(670 166)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.1s" begin="0.4s" repeatCount="indefinite"/>
+<rect width="156" height="44" rx="22" fill="#14122B" stroke="#4F8DC9" stroke-opacity=".45"/>
+<rect width="156" height="44" rx="22" fill="#4F8DC9" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#4F8DC9"/><circle cx="24" cy="22" r="6" fill="none" stroke="#4F8DC9" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">PostgreSQL</text></g></g>
+<g transform="translate(838 166)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.0s" begin="0.8s" repeatCount="indefinite"/>
+<rect width="109" height="44" rx="22" fill="#14122B" stroke="#DC382D" stroke-opacity=".45"/>
+<rect width="109" height="44" rx="22" fill="#DC382D" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#DC382D"/><circle cx="24" cy="22" r="6" fill="none" stroke="#DC382D" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">Redis</text></g></g>
+<text x="600" y="248" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#A78BFA" letter-spacing="1.5">Tools &amp; Platforms</text>
+<g transform="translate(230 270)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.7s" begin="1.2s" repeatCount="indefinite"/>
+<rect width="90" height="44" rx="22" fill="#14122B" stroke="#F05032" stroke-opacity=".45"/>
+<rect width="90" height="44" rx="22" fill="#F05032" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#F05032"/><circle cx="24" cy="22" r="6" fill="none" stroke="#F05032" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">Git</text></g></g>
+<g transform="translate(332 270)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.4s" begin="1.6s" repeatCount="indefinite"/>
+<rect width="118" height="44" rx="22" fill="#14122B" stroke="#E2E8F0" stroke-opacity=".45"/>
+<rect width="118" height="44" rx="22" fill="#E2E8F0" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#E2E8F0"/><circle cx="24" cy="22" r="6" fill="none" stroke="#E2E8F0" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">GitHub</text></g></g>
+<g transform="translate(462 270)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.1s" begin="0.0s" repeatCount="indefinite"/>
+<rect width="127" height="44" rx="22" fill="#14122B" stroke="#3B9BE8" stroke-opacity=".45"/>
+<rect width="127" height="44" rx="22" fill="#3B9BE8" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#3B9BE8"/><circle cx="24" cy="22" r="6" fill="none" stroke="#3B9BE8" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">VS Code</text></g></g>
+<g transform="translate(601 270)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.0s" begin="0.4s" repeatCount="indefinite"/>
+<rect width="109" height="44" rx="22" fill="#14122B" stroke="#F24E1E" stroke-opacity=".45"/>
+<rect width="109" height="44" rx="22" fill="#F24E1E" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#F24E1E"/><circle cx="24" cy="22" r="6" fill="none" stroke="#F24E1E" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">Figma</text></g></g>
+<g transform="translate(722 270)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.7s" begin="0.8s" repeatCount="indefinite"/>
+<rect width="118" height="44" rx="22" fill="#14122B" stroke="#FFFFFF" stroke-opacity=".45"/>
+<rect width="118" height="44" rx="22" fill="#FFFFFF" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#FFFFFF"/><circle cx="24" cy="22" r="6" fill="none" stroke="#FFFFFF" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">Vercel</text></g></g>
+<g transform="translate(852 270)"><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.4s" begin="1.2s" repeatCount="indefinite"/>
+<rect width="118" height="44" rx="22" fill="#14122B" stroke="#2496ED" stroke-opacity=".45"/>
+<rect width="118" height="44" rx="22" fill="#2496ED" fill-opacity=".07"/>
+<circle cx="24" cy="22" r="6" fill="#2496ED"/><circle cx="24" cy="22" r="6" fill="none" stroke="#2496ED" stroke-opacity=".5"><animate attributeName="r" values="6;12;6" dur="3.5s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".5;0;.5" dur="3.5s" repeatCount="indefinite"/></circle>
+<text x="40" y="28" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="600" fill="#E2E8F0">Docker</text></g></g>
+</svg>

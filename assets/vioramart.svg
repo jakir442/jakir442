@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="vioramart.vercel.app">
+<defs>
+<linearGradient id="vbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#150B26"/><stop offset="1" stop-color="#2A0F3D"/></linearGradient>
+<linearGradient id="vac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+<radialGradient id="vgl"><stop offset="0" stop-color="#A855F7" stop-opacity=".5"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+<clipPath id="vcl"><rect width="800" height="450" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#vcl)">
+<rect width="800" height="450" fill="url(#vbg)"/>
+<circle cx="640" cy="120" r="230" fill="url(#vgl)"><animate attributeName="cx" values="640;600;640" dur="12s" repeatCount="indefinite"/></circle>
+<rect width="800" height="52" fill="#000" fill-opacity=".28"/>
+<circle cx="28" cy="26" r="6" fill="#FB7185"/><circle cx="50" cy="26" r="6" fill="#FBBF24"/><circle cx="72" cy="26" r="6" fill="#34D399"/>
+<rect x="104" y="11" width="592" height="30" rx="15" fill="#fff" fill-opacity=".08"/>
+<path d="M126 22v-3a4 4 0 0 1 8 0v3m-9 0h10v8h-10z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.4" transform="translate(-1 -3)"/>
+<text x="148" y="31" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#fff" fill-opacity=".75">vioramart.vercel.app</text>
+<defs><linearGradient id="vp0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#C084FC"/></linearGradient><linearGradient id="vp1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F472B6"/><stop offset="1" stop-color="#FB7185"/></linearGradient><linearGradient id="vp2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#38BDF8"/></linearGradient><linearGradient id="vp3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#F59E0B"/></linearGradient></defs>
+<text x="40" y="96" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#fff">Viora<tspan fill="#F0ABFC">Mart</tspan></text>
+<rect x="210" y="76" width="400" height="30" rx="15" fill="#fff" fill-opacity=".09"/><circle cx="230" cy="91" r="6" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="1.8"/><path d="M235 96l5 5" stroke="#fff" stroke-opacity=".6" stroke-width="1.8" stroke-linecap="round"/>
+<text x="250" y="96" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13" fill="#fff" fill-opacity=".5">Cari produk favoritmu</text>
+<g transform="translate(724 90)"><path d="M-12-10h5l4 16h14l4-12h-21" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0" cy="12" r="2.4" fill="#fff"/><circle cx="12" cy="12" r="2.4" fill="#fff"/>
+<circle cx="14" cy="-10" r="9" fill="#F472B6"><animate attributeName="r" values="9;11;9" dur="2s" repeatCount="indefinite"/></circle><text x="14" y="-6" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="800" fill="#fff">3</text></g>
+<clipPath id="vbn"><rect x="40" y="124" width="720" height="76" rx="20"/></clipPath><rect x="40" y="124" width="720" height="76" rx="20" fill="url(#vac)"/>
+<g clip-path="url(#vbn)"><circle cx="700" cy="124" r="60" fill="#fff" fill-opacity=".12"/><circle cx="650" cy="200" r="40" fill="#fff" fill-opacity=".10"/></g>
+<text x="68" y="158" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="800" fill="#fff">Belanja nyaman, checkout cepat</text>
+<text x="68" y="182" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#fff" fill-opacity=".85">Login aman, keranjang tersimpan, pesanan terpantau.</text>
+<rect x="600" y="145" width="132" height="34" rx="17" fill="#fff"/><text x="666" y="167" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="800" fill="#7E22CE">Mulai belanja</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.5s" repeatCount="indefinite"/>
+<rect x="40" y="216" width="168" height="196" rx="18" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+<rect x="50" y="226" width="148" height="82" rx="12" fill="url(#vp0)"/><rect x="96" y="258" width="56" height="42" rx="10" fill="#fff" fill-opacity=".85"/><path d="M108 260v-6a16 16 0 0 1 32 0v6" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<rect x="54" y="322" width="96" height="9" rx="4.5" fill="#fff" fill-opacity=".7"/><rect x="54" y="340" width="64" height="8" rx="4" fill="#fff" fill-opacity=".25"/>
+<text x="54" y="378" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#fff">Rp 249K</text>
+<circle cx="176" cy="372" r="16" fill="url(#vac)"/><path d="M176 365v14M169 372h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.1s" repeatCount="indefinite"/>
+<rect x="224" y="216" width="168" height="196" rx="18" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+<rect x="234" y="226" width="148" height="82" rx="12" fill="url(#vp1)"/><circle cx="308" cy="262" r="30" fill="#fff" fill-opacity=".85"/><circle cx="308" cy="262" r="13" fill="#F472B6"/>
+<rect x="238" y="322" width="96" height="9" rx="4.5" fill="#fff" fill-opacity=".7"/><rect x="238" y="340" width="64" height="8" rx="4" fill="#fff" fill-opacity=".25"/>
+<text x="238" y="378" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#fff">Rp 129K</text>
+<circle cx="360" cy="372" r="16" fill="url(#vac)"/><path d="M360 365v14M353 372h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.7s" repeatCount="indefinite"/>
+<rect x="408" y="216" width="168" height="196" rx="18" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+<rect x="418" y="226" width="148" height="82" rx="12" fill="url(#vp2)"/><path d="M454 292l38-62 38 62z" fill="#fff" fill-opacity=".85"/>
+<rect x="422" y="322" width="96" height="9" rx="4.5" fill="#fff" fill-opacity=".7"/><rect x="422" y="340" width="64" height="8" rx="4" fill="#fff" fill-opacity=".25"/>
+<text x="422" y="378" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#fff">Rp 349K</text>
+<circle cx="544" cy="372" r="16" fill="url(#vac)"/><path d="M544 365v14M537 372h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6.3s" repeatCount="indefinite"/>
+<rect x="592" y="216" width="168" height="196" rx="18" fill="#fff" fill-opacity=".06" stroke="#fff" stroke-opacity=".14"/>
+<rect x="602" y="226" width="148" height="82" rx="12" fill="url(#vp3)"/><rect x="644" y="236" width="64" height="52" rx="26" fill="#fff" fill-opacity=".85"/><rect x="660" y="252" width="32" height="20" rx="10" fill="#FBBF24"/>
+<rect x="606" y="322" width="96" height="9" rx="4.5" fill="#fff" fill-opacity=".7"/><rect x="606" y="340" width="64" height="8" rx="4" fill="#fff" fill-opacity=".25"/>
+<text x="606" y="378" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="800" fill="#fff">Rp 89K</text>
+<circle cx="728" cy="372" r="16" fill="url(#vac)"/><path d="M728 365v14M721 372h14" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></g>
+</g>
+<rect x=".75" y=".75" width="798.5" height="448.5" rx="21.5" fill="none" stroke="url(#vac)" stroke-opacity=".7" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="cintanagara-smart-village.vercel.app">
+<defs>
+<linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04201C"/><stop offset="1" stop-color="#06302A"/></linearGradient>
+<linearGradient id="cac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+<radialGradient id="cgl"><stop offset="0" stop-color="#10B981" stop-opacity=".5"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+<clipPath id="ccl"><rect width="800" height="450" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#ccl)">
+<rect width="800" height="450" fill="url(#cbg)"/>
+<circle cx="640" cy="120" r="230" fill="url(#cgl)"><animate attributeName="cx" values="640;600;640" dur="12s" repeatCount="indefinite"/></circle>
+<rect width="800" height="52" fill="#000" fill-opacity=".28"/>
+<circle cx="28" cy="26" r="6" fill="#FB7185"/><circle cx="50" cy="26" r="6" fill="#FBBF24"/><circle cx="72" cy="26" r="6" fill="#34D399"/>
+<rect x="104" y="11" width="592" height="30" rx="15" fill="#fff" fill-opacity=".08"/>
+<path d="M126 22v-3a4 4 0 0 1 8 0v3m-9 0h10v8h-10z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.4" transform="translate(-1 -3)"/>
+<text x="148" y="31" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#fff" fill-opacity=".75">cintanagara-smart-village.vercel.app</text>
+<defs><linearGradient id="csky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F766E"/><stop offset=".6" stop-color="#34D399"/><stop offset="1" stop-color="#FDE68A"/></linearGradient><clipPath id="cscene"><rect x="24" y="68" width="752" height="224" rx="20"/></clipPath></defs>
+<g clip-path="url(#cscene)">
+<rect x="24" y="68" width="752" height="224" fill="url(#csky)"/>
+<circle cx="660" cy="150" r="70" fill="#FEF08A" fill-opacity=".35"><animate attributeName="r" values="62;78;62" dur="5s" repeatCount="indefinite"/></circle><circle cx="660" cy="150" r="38" fill="#FEF9C3"/>
+<g fill="#fff" fill-opacity=".85"><g><animateTransform attributeName="transform" type="translate" values="-60 0;820 0" dur="46s" repeatCount="indefinite"/><ellipse cx="120" cy="86" rx="38" ry="10"/><ellipse cx="144" cy="80" rx="26" ry="10"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="-340 0;540 0" dur="62s" repeatCount="indefinite"/><ellipse cx="420" cy="134" rx="30" ry="9"/><ellipse cx="438" cy="128" rx="20" ry="9"/></g></g>
+<path d="M24 230L170 150 290 214 420 126 560 220 700 160 776 210V292H24z" fill="#115E59" fill-opacity=".75"/>
+<path d="M24 236q190-34 380 0t380 0v64H24z" fill="#15803D"/><path d="M24 252q190-28 380 0t380 0v48H24z" fill="#16A34A"/><path d="M24 268q190-22 380 0t380 0v32H24z" fill="#22C55E"/><g transform="translate(470 214) scale(1)"><rect x="0" y="0" width="34" height="24" fill="#FEF3C7"/><path d="M-5 0L17-18 39 0z" fill="#DC2626"/><rect x="13" y="8" width="9" height="16" fill="#92400E"/></g><g transform="translate(530 226) scale(0.8)"><rect x="0" y="0" width="34" height="24" fill="#FEF3C7"/><path d="M-5 0L17-18 39 0z" fill="#DC2626"/><rect x="13" y="8" width="9" height="16" fill="#92400E"/></g><g transform="translate(600 208) scale(1.1)"><rect x="0" y="0" width="34" height="24" fill="#FEF3C7"/><path d="M-5 0L17-18 39 0z" fill="#DC2626"/><rect x="13" y="8" width="9" height="16" fill="#92400E"/></g><g transform="translate(300 230) scale(0.9)"><rect x="0" y="0" width="34" height="24" fill="#FEF3C7"/><path d="M-5 0L17-18 39 0z" fill="#DC2626"/><rect x="13" y="8" width="9" height="16" fill="#92400E"/></g>
+</g>
+<text x="52" y="124" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="800" fill="#ECFDF5" letter-spacing="-.5">Cintanagara</text>
+<text x="52" y="156" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#FEF9C3">Smart Village</text>
+<text x="52" y="182" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#ECFDF5" fill-opacity=".9">Informasi dan layanan desa, kini lebih dekat.</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4.4s" repeatCount="indefinite"/><rect x="24" y="312" width="236" height="112" rx="18" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".15"/>
+<circle cx="60" cy="350" r="18" fill="#34D399" fill-opacity=".22"/><circle cx="60" cy="350" r="7" fill="#34D399"/>
+<text x="48" y="394" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16.5" font-weight="800" fill="#ECFDF5">Profil desa</text>
+<text x="48" y="412" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#A7F3D0" fill-opacity=".8">Sejarah, wilayah, perangkat</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.1000000000000005s" repeatCount="indefinite"/><rect x="276" y="312" width="236" height="112" rx="18" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".15"/>
+<circle cx="312" cy="350" r="18" fill="#22D3EE" fill-opacity=".22"/><circle cx="312" cy="350" r="7" fill="#22D3EE"/>
+<text x="300" y="394" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16.5" font-weight="800" fill="#ECFDF5">Layanan warga</text>
+<text x="300" y="412" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#A7F3D0" fill-opacity=".8">Surat dan pengajuan online</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.800000000000001s" repeatCount="indefinite"/><rect x="528" y="312" width="236" height="112" rx="18" fill="#fff" fill-opacity=".07" stroke="#fff" stroke-opacity=".15"/>
+<circle cx="564" cy="350" r="18" fill="#FBBF24" fill-opacity=".22"/><circle cx="564" cy="350" r="7" fill="#FBBF24"/>
+<text x="552" y="394" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16.5" font-weight="800" fill="#ECFDF5">Berita &amp; agenda</text>
+<text x="552" y="412" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#A7F3D0" fill-opacity=".8">Kabar terbaru dari desa</text></g>
+</g>
+<rect x=".75" y=".75" width="798.5" height="448.5" rx="21.5" fill="none" stroke="url(#cac)" stroke-opacity=".7" stroke-width="1.5"/>
+</svg>
